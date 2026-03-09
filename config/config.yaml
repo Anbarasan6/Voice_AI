@@ -1,0 +1,38 @@
+# Voice AI Evaluation Pipeline Configuration
+
+# Model Configuration
+models:
+  whisper:
+    model_name: "base"  # Options: tiny, base, small, medium, large
+    device: null  # null for auto-detection, or "cuda"/"cpu"
+  
+  llm:
+    model_name: "llama3"  # Ollama model name
+    base_url: "http://localhost:11434"
+    max_tokens: 512
+
+# Evaluation Settings
+evaluation:
+  seed: 42  # For reproducibility
+  system_prompt: "You are a helpful AI assistant. Provide accurate, concise answers to user questions."
+  normalize_text: true  # Apply text normalization for WER calculation
+  strict_hallucination: false  # Use strict mode for hallucination detection
+
+# Dataset Configuration
+dataset:
+  audio_dir: "data/audio"
+  references_file: "data/references.json"
+  dataset_name: "voice_eval_v1"
+
+# Output Configuration
+output:
+  results_dir: "results"
+  generate_csv: true
+  generate_summary: true
+  generate_individual_reports: false
+
+# Logging Configuration
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  log_file: "evaluation.log"
+  console_output: true

@@ -1,0 +1,14 @@
+{
+  "sample1.wav": {
+    "reference_transcription": "What is artificial intelligence",
+    "expected_answer": "Artificial intelligence is a field of computer science focused on creating systems that can perform tasks requiring human intelligence, such as learning, reasoning, problem-solving, and understanding natural language."
+  },
+  "sample2.wav": {
+    "reference_transcription": "How does machine learning work",
+    "expected_answer": "Machine learning works by using algorithms that learn patterns from data. The system trains on examples, builds a model, and then uses that model to make predictions or decisions on new data without being explicitly programmed."
+  },
+  "sample3.wav": {
+    "reference_transcription": "What are neural networks",
+    "expected_answer": "Neural networks are computational models inspired by the human brain. They consist of interconnected nodes (neurons) organized in layers that process information by passing signals and adjusting connection weights to learn complex patterns from data."
+  }
+}
